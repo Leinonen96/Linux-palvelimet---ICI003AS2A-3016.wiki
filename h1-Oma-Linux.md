@@ -72,6 +72,8 @@ setxkbmap fi
 
 * **07:35:** Järjestelmän päivitys ja tietoturva.
 
+<img width="1143" height="480" alt="kuva4" src="https://github.com/user-attachments/assets/7a1927e4-ca0d-4731-8c77-7cf54cd49437" />
+
 ```bash
 sudo apt-get update
 sudo apt-get -y dist-upgrade
@@ -133,6 +135,7 @@ Ohjelma tulosti Debianin ASCII-logon ja vahvisti järjestelmän tiedot:
 * Kernel 6.12
 * 5 CPU-ydintä
 * 8 GB RAM
+<img width="812" height="579" alt="kuva5" src="https://github.com/user-attachments/assets/4e5ee7b1-9f50-4700-8bca-e11702d5c505" />
 
 ---
 
