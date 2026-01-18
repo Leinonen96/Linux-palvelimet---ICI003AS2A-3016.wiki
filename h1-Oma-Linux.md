@@ -53,6 +53,7 @@ setxkbmap fi
 **Havainto:** ÅÄÖ-merkit alkoivat toimia heti.
 
 ![Live keyboard layout](https://github.com/user-attachments/assets/6eee1224-58a3-4cf8-900c-3ba2b283079d)
+
 ![Live keyboard layout](https://github.com/user-attachments/assets/fb4d1a18-8dd3-4981-b815-06738f709449)
 
 * **07:12:** Aloitin varsinaisen asennuksen Calamares-ohjelmalla.
@@ -66,7 +67,6 @@ setxkbmap fi
 * Osiointi: Erase disk (60 GB)
 
 ![Live keyboard layout](https://github.com/user-attachments/assets/78f1bb8b-cd2a-4011-93f1-7c25883b6a46)
-
 
 * **07:30:** Asennus valmistui. Poistin asennusmedian ja kirjauduin sisään tunnuksella `tuomas`.
 
@@ -135,6 +135,7 @@ Ohjelma tulosti Debianin ASCII-logon ja vahvisti järjestelmän tiedot:
 * Kernel 6.12
 * 5 CPU-ydintä
 * 8 GB RAM
+
 ![Live keyboard layout](https://github.com/user-attachments/assets/4e5ee7b1-9f50-4700-8bca-e11702d5c505)
 
 ---
@@ -142,3 +143,13 @@ Ohjelma tulosti Debianin ASCII-logon ja vahvisti järjestelmän tiedot:
 ## 5. Lopputulos
 
 Tehtävä suoritettiin onnistuneesti. Virtuaalikone on päivitetty, suojattu palomuurilla ja sen käytettävyys on optimoitu ajureilla. Järjestelmä on valmis Linux-palvelinkurssin jatkotehtäviin.
+
+---
+
+## Lähteet
+
+**Lähteet ja työkalut:**
+
+- Karvinen, Tero 2006: *Raportin kirjoittaminen*.
+- Karvinen, Tero 2024: *Linux Palvelimet -kurssiohjeet*.
+- Raportin rakenteen jäsentelyssä ja kielenhuollossa on käytetty apuna Gemini-tekoälyä.
