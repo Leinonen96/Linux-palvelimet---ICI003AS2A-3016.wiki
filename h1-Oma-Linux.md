@@ -14,3 +14,5 @@ Luettavuus: Käytä selkeitä väliotsikoita, huolellista kieltä ja lisää alk
 Rehellisyys ja viitteet: Merkitse aina lähteet (myös tekoäly) ja vältä ehdottomasti sepittämistä tai plagiointia.
 
 ## a)
+
+## k)
