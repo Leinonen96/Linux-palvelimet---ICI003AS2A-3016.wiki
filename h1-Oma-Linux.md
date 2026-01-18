@@ -52,8 +52,8 @@ setxkbmap fi
 
 **Havainto:** ÅÄÖ-merkit alkoivat toimia heti.
 
-<img width="1395" height="852" alt="image" src="https://github.com/user-attachments/assets/fff68e21-42f9-4774-a738-4877960a4bb8" />
-<img width="1395" height="885" alt="image" src="https://github.com/user-attachments/assets/ac9086b4-d4ce-4461-b840-e7613ef90447" />
+<img width="1395" height="852" alt="kuva1" src="https://github.com/user-attachments/assets/6eee1224-58a3-4cf8-900c-3ba2b283079d" />
+<img width="1395" height="885" alt="kuva2" src="https://github.com/user-attachments/assets/fb4d1a18-8dd3-4981-b815-06738f709449" />
 
 * **07:12:** Aloitin varsinaisen asennuksen Calamares-ohjelmalla.
 
@@ -65,7 +65,7 @@ setxkbmap fi
 
 * Osiointi: Erase disk (60 GB)
 
-<img width="1029" height="663" alt="image" src="https://github.com/user-attachments/assets/3fc9e867-1ff3-4777-89f5-8b60f7ffbdfc" />
+<img width="1029" height="663" alt="kuva3" src="https://github.com/user-attachments/assets/78f1bb8b-cd2a-4011-93f1-7c25883b6a46" />
 
 
 * **07:30:** Asennus valmistui. Poistin asennusmedian ja kirjauduin sisään tunnuksella `tuomas`.
