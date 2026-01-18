@@ -52,7 +52,7 @@ setxkbmap fi
 
 **Havainto:** ÅÄÖ-merkit alkoivat toimia heti.
 
-<img width="1395" height="852" alt="kuva1" src="https://github.com/user-attachments/assets/6eee1224-58a3-4cf8-900c-3ba2b283079d" />
+![Live keyboard layout](https://github.com/user-attachments/assets/6eee1224-58a3-4cf8-900c-3ba2b283079d)
 <img width="1395" height="885" alt="kuva2" src="https://github.com/user-attachments/assets/fb4d1a18-8dd3-4981-b815-06738f709449" />
 
 * **07:12:** Aloitin varsinaisen asennuksen Calamares-ohjelmalla.
