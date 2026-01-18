@@ -65,14 +65,14 @@ setxkbmap fi
 
 * Osiointi: Erase disk (60 GB)
 
-<img width="1029" height="663" alt="kuva3" src="https://github.com/user-attachments/assets/78f1bb8b-cd2a-4011-93f1-7c25883b6a46" />
+![Live keyboard layout](https://github.com/user-attachments/assets/78f1bb8b-cd2a-4011-93f1-7c25883b6a46)
 
 
 * **07:30:** Asennus valmistui. Poistin asennusmedian ja kirjauduin sisään tunnuksella `tuomas`.
 
 * **07:35:** Järjestelmän päivitys ja tietoturva.
 
-<img width="1143" height="480" alt="kuva4" src="https://github.com/user-attachments/assets/7a1927e4-ca0d-4731-8c77-7cf54cd49437" />
+![Live keyboard layout](https://github.com/user-attachments/assets/7a1927e4-ca0d-4731-8c77-7cf54cd49437)
 
 ```bash
 sudo apt-get update
@@ -135,7 +135,7 @@ Ohjelma tulosti Debianin ASCII-logon ja vahvisti järjestelmän tiedot:
 * Kernel 6.12
 * 5 CPU-ydintä
 * 8 GB RAM
-<img width="812" height="579" alt="kuva5" src="https://github.com/user-attachments/assets/4e5ee7b1-9f50-4700-8bca-e11702d5c505" />
+![Live keyboard layout](https://github.com/user-attachments/assets/4e5ee7b1-9f50-4700-8bca-e11702d5c505)
 
 ---
 
