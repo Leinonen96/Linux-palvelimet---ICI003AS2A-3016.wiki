@@ -5,14 +5,6 @@
 
 ---
 
-## Ympäristö
-
-* **Isäntäkone:** Windows 11 Pro
-* **Prosessori:** Intel i9-10900K
-* **Virtualisointi:** VirtualBox 7.2.4
-
----
-
 ## x) Lue ja tiivistä: Raportin kirjoittaminen
 
 ### Tiivistelmä Tero Karvisen (2006) ohjeista raportin laadintaan
