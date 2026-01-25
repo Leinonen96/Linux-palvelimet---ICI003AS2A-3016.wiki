@@ -69,9 +69,9 @@ Kokeilin levynkäytön analysointia kotihakemistossani komennolla `ncdu`. Se on 
 
 ![ncdu käynnistys](https://github.com/user-attachments/assets/a0fcfc40-9f58-4bb3-b74b-d1e4cfaeae28)
 
-![ncdu hakemistorakenne](https://github.com/user-attachments/assets/751e6c6a-b91d-40a4-9f1f-7219e5ee6456)
-
 ### httpie
 Testasin ohjelmaa tekemällä GET-pyynnön julkiseen API:in komennolla `http https://api.github.com`. Ohjelma värittää JSON-tulosteen automaattisesti, mikä helpottaa koodin lukemista huomattavasti.
+
+![ncdu hakemistorakenne](https://github.com/user-attachments/assets/751e6c6a-b91d-40a4-9f1f-7219e5ee6456)
 
 ![httpie JSON-tuloste](https://github.com/user-attachments/assets/359978e3-fa8a-418c-9353-a75bdd877a0a)
