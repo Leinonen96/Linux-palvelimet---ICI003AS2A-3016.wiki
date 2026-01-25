@@ -44,8 +44,12 @@ Tekstissä mainitaan `/etc` ja `/var/log` kriittisinä paikkoina tiedon etsimise
 ```bash
 sudo apt-get update
 sudo apt-get install -y micro
+```
 
-Markdown
+**Tulos:** Micro asentui ongelmitta ja on nyt käytettävissä komennolla `micro`.
+
+---
+
 ## b) Apt
 *Tehtävä: Asenna kolme itsellesi uutta komentoriviohjelmaa kerralla ja kokeile niitä.*
 
@@ -53,19 +57,21 @@ Markdown
 
 ```bash
 sudo apt-get install -y btop ncdu httpie
-btop
+```
+
+### btop
 Käynnistin ohjelman komennolla btop. Ohjelma näyttää prosessorien kuorman, muistin käytön ja verkkoliikenteen erittäin selkeässä TUI-rajapinnassa (Text User Interface).
 
-<img width="1574" height="998" alt="kuva2" src="https://github.com/user-attachments/assets/e1724995-83d4-4869-8133-f30d768322dd" />
+![btop käyttöliittymä](https://github.com/user-attachments/assets/e1724995-83d4-4869-8133-f30d768322dd)
 
-ncdu
-Kokeilin levynkäytön analysointia kotihakemistossani komennolla ncdu. Se on huomattavasti nopeampi ja selkeämpi tapa nähdä levyn käyttö kuin perinteinen du -sh.
+### ncdu
+Kokeilin levynkäytön analysointia kotihakemistossani komennolla `ncdu`. Se on huomattavasti nopeampi ja selkeämpi tapa nähdä levyn käyttö kuin perinteinen `du -sh`.
 
-<img width="1555" height="964" alt="kuva3" src="https://github.com/user-attachments/assets/a0fcfc40-9f58-4bb3-b74b-d1e4cfaeae28" />
+![ncdu käynnistys](https://github.com/user-attachments/assets/a0fcfc40-9f58-4bb3-b74b-d1e4cfaeae28)
 
-<img width="1570" height="646" alt="kuva4" src="https://github.com/user-attachments/assets/751e6c6a-b91d-40a4-9f1f-7219e5ee6456" />
+![ncdu hakemistorakenne](https://github.com/user-attachments/assets/751e6c6a-b91d-40a4-9f1f-7219e5ee6456)
 
-httpie
-Testasin ohjelmaa tekemällä GET-pyynnön julkiseen API:in komennolla http https://api.github.com. Ohjelma värittää JSON-tulosteen automaattisesti, mikä helpottaa koodin lukemista huomattavasti.
+### httpie
+Testasin ohjelmaa tekemällä GET-pyynnön julkiseen API:in komennolla `http https://api.github.com`. Ohjelma värittää JSON-tulosteen automaattisesti, mikä helpottaa koodin lukemista huomattavasti.
 
-<img width="1569" height="732" alt="kuva5" src="https://github.com/user-attachments/assets/359978e3-fa8a-418c-9353-a75bdd877a0a" />
+![httpie JSON-tuloste](https://github.com/user-attachments/assets/359978e3-fa8a-418c-9353-a75bdd877a0a)
