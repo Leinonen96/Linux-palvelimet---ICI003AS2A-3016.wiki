@@ -34,8 +34,6 @@
 * **Hallinta (Sudo):** "Pienimmän oikeuden periaate" (Minimum privilege principle) tarkoittaa, että järjestelmää hallitaan peruskäyttäjänä ja `sudo`-komentoa käytetään rajoitetusti vain korkeita oikeuksia vaativiin toimenpiteisiin.
 
 **Oma kysymys/huomio:**
-Karvinen mainitsee, että `rm` poistaa tiedostot välittömästi ilman roskakoria. Olisiko koodarin näkökulmasta järkevää tehdä `alias rm='rm -i'`, jotta kone kysyisi vahvistusta ennen poistoa, vai hidastaako se liikaa workflow'ta?
-
 Tekstissä mainitaan `/etc` ja `/var/log` kriittisinä paikkoina tiedon etsimiseen. Mutta entä kun siirrytään pilvipalveluihin ja Dockeriin? Jääkö tässä kuvattu tiedostojen ja hakemistojen manuaalinen selaaminen oikeasti vähemmälle, jos lokit luetaankin suoraan järjestelmävirroista (stdout) eikä fyysisistä tiedostoista? Onko FHS-hierarkia enää koodarille niin relevantti, jos infra on täysin kontitettu?
 
 ---
