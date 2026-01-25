@@ -57,19 +57,20 @@ sudo apt-get install -y micro
 Käynnistin ohjelman komennolla `btop`.  
 Ohjelma näyttää prosessorien kuorman, muistin käytön ja verkkoliikenteen erittäin selkeässä TUI-rajapinnassa.
 
-![Live keyboard layout](https://github.com/user-attachments/assets/6b4373f8-e09c-4887-bfc6-8c0f189109f5)
+<img width="1574" height="998" alt="kuva2" src="https://github.com/user-attachments/assets/e1724995-83d4-4869-8133-f30d768322dd" />
 
 ### ncdu
 Kokeilin levynkäytön analysointia kotihakemistossani komennolla `ncdu`.  
 Se on huomattavasti nopeampi ja selkeämpi kuin perinteinen `du -sh`.
 
-![Live keyboard layout](https://github.com/user-attachments/assets/29c6407d-7e30-403a-8953-f4bd8ee034dc)
+<img width="1555" height="964" alt="kuva3" src="https://github.com/user-attachments/assets/a0fcfc40-9f58-4bb3-b74b-d1e4cfaeae28" />
 
-![Live keyboard layout](https://github.com/user-attachments/assets/038507f1-d6b9-40e6-bcaa-f31ce2ea2045)
+<img width="1570" height="646" alt="kuva4" src="https://github.com/user-attachments/assets/751e6c6a-b91d-40a4-9f1f-7219e5ee6456" />
 
 ### httpie
 Testasin ohjelmaa tekemällä GET-pyynnön julkiseen API:in komennolla  
 `http https://api.github.com`.  
 Ohjelma värittää JSON-tulosteen automaattisesti, mikä helpottaa lukemista.
 
-![Live keyboard layout](https://github.com/user-attachments/assets/f6a69c9a-dd78-49b3-bd66-49ec5882b69d)
+<img width="1569" height="732" alt="kuva5" src="https://github.com/user-attachments/assets/359978e3-fa8a-418c-9353-a75bdd877a0a" />
+
