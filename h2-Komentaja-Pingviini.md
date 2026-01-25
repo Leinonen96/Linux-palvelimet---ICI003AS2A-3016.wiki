@@ -176,3 +176,29 @@ ls /etc | grep "conf" | tail -n 5
 **Havainto:** Ensimmäinen putki suodattaa listan ja toinen rajoittaa näytettävien rivien määrän.
 
 ![Pipe-komennon ketjutus](https://github.com/user-attachments/assets/e132f170-14de-439e-b5b2-c7ef628f07f7)
+
+---
+
+## f) Rauta
+*Tehtävä: Listaa testaamasi koneen rauta ja analysoi listaus.*
+
+**01:10** – Asensin `lshw`-työkalun (list hardware) ja ajoin sen suositelluilla vivuilla. `-short` tekee listauksesta helppolukuisen puun ja `-sanitize` poistaa yksityiset tiedot, kuten sarjanumerot.
+
+```bash
+sudo apt-get install -y lshw
+sudo lshw -short -sanitize
+```
+
+### Analyysi:
+
+**System & Bus:** Kone tunnistuu suoraan VirtualBox-ympäristöksi, mikä on odotettua.
+
+**Memory:** Keskusmuistia on varattu 8 GiB (8GiB System memory), mikä vastaa asettamaani ympäristökuvausta.
+
+**Processor:** Listaus paljastaa isäntäkoneen tarkan prosessorimallin: Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz.
+
+**Network:** Verkkokorttina toimii VirtualBoxin emuloitu 82540EM Gigabit Ethernet Controller.
+
+**Storage (Disk):** Virtuaalinen kiintolevy tunnistuu nimellä 64GB VBOX HARDDISK.
+
+![lshw-listaus laitteistosta](https://github.com/user-attachments/assets/1b8556ab-0d50-438a-a4cb-2efbf99965f9)
