@@ -75,3 +75,43 @@ Testasin ohjelmaa tekemällä GET-pyynnön julkiseen API:in komennolla `http htt
 ![ncdu hakemistorakenne](https://github.com/user-attachments/assets/751e6c6a-b91d-40a4-9f1f-7219e5ee6456)
 
 ![httpie JSON-tuloste](https://github.com/user-attachments/assets/359978e3-fa8a-418c-9353-a75bdd877a0a)
+
+---
+
+## c) FHS (Filesystem Hierarchy Standard)
+*Tehtävä: Esittele kriittiset hakemistot ja anna niistä käytännön esimerkit.*
+
+**00:14** – Palasin tehtävän pariin ja jatkoin hakemistorakenteen tutkimista terminaalissa. Linux-järjestelmissä hakemistorakenne on vakioitu FHS-standardilla.
+
+### Tärkeät hakemistot ja esimerkit:
+
+**`/` (Root)** – Koko järjestelmän juuri.
+```bash
+ls -F /
+```
+
+**`/home`** – Käyttäjien kotihakemistojen sijainti.
+```bash
+ls /home
+```
+
+**`~` (Käyttäjän kotihakemisto)** – Paikka käyttäjän omalle datalle ja asetuksille.
+```bash
+ls -a ~
+```
+
+**`/etc`** – Järjestelmän laajuiset asetukset tekstimuodossa.
+```bash
+cat /etc/hostname
+```
+
+**`/media`** – Siirrettävät laitteet.
+```bash
+ls /media
+```
+
+**`/var/log`** – Järjestelmän lokitiedostot.
+```bash
+ls /var/log
+sudo journalctl
+```
