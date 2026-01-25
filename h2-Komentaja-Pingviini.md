@@ -41,5 +41,8 @@ Tekstissä mainitaan `/etc` ja `/var/log` kriittisinä paikkoina tiedon etsimise
 ## a) Micro
 *Tehtävä: Asenna micro-editori.*
 
-**[Aikaleima]** - Asennus:
+**20:40** – Aloitin asennuksen. Päivitin ensin pakettilistat varmistaakseni uusimmat versiot, kuten ohjeissa suositellaan.
+
 ```bash
+sudo apt-get update
+sudo apt-get install -y micro
