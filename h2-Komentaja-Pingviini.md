@@ -119,3 +119,42 @@ sudo journalctl
 ```
 
 ![Järjestelmän lokitiedostot](https://github.com/user-attachments/assets/cf8e0e7d-7a10-481c-8a6b-c46a8093e4cf)
+
+---
+
+## d) The Friendly M
+*Tehtävä: Näytä 2–3 kuvaavaa esimerkkiä grep-komennon käytöstä.*
+
+**00:51** – Aloitin grep-harjoitukset. Käytin apuna `man grep` -ohjetta ymmärtääkseni eri vipujen (flags) vaikutuksen.
+
+### Esimerkki 1: Sanan etsiminen tiedostosta
+
+Etsin oman käyttäjänimeni `/etc/passwd`-tiedostosta nähdäkseni käyttäjäni UID- ja GID-tiedot.
+
+```bash
+grep "tuomas" /etc/passwd
+```
+
+**Havainto:** Komento tulostaa vain sen rivin, jolta haettu sana löytyy.
+
+### Esimerkki 2: Hakutuloksen suodattaminen (Pipe + Grep)
+
+Käytin grep-komentoa suodattamaan journalctl-lokista vain ne rivit, joissa mainitaan sana "kernel".
+
+```bash
+sudo journalctl -n 100 | grep "kernel"
+```
+
+**Havainto:** Putken (`|`) avulla grep toimii hyvänä suodattimena. 
+
+### Esimerkki 3: Kirjainkoosta piittaamaton haku ja rivinumerot
+
+Etsin sanaa "linux" tiedostosta `/etc/os-release` käyttämällä `-i` (ignore case) ja `-n` (line number) vipuja.
+
+```bash
+grep -in "linux" /etc/os-release
+```
+
+**Havainto:** `-i`-vipu on hyödyllinen, jos ei ole varma kirjoitusasusta, ja `-n` kertoo tarkalleen, millä rivillä osuma on.
+
+<img width="1556" height="649" alt="kuva8" src="https://github.com/user-attachments/assets/5e8bc792-4c33-49d0-ac8f-440225ad3ba3" />
