@@ -100,6 +100,8 @@ ls /home
 ls -a ~
 ```
 
+![Kotihakemiston sisältö](https://github.com/user-attachments/assets/2fc98e2f-0d2c-4aa9-9f43-2cc733b04f42)
+
 **`/etc`** – Järjestelmän laajuiset asetukset tekstimuodossa.
 ```bash
 cat /etc/hostname
@@ -115,3 +117,5 @@ ls /media
 ls /var/log
 sudo journalctl
 ```
+
+![Järjestelmän lokitiedostot](https://github.com/user-attachments/assets/cf8e0e7d-7a10-481c-8a6b-c46a8093e4cf)
