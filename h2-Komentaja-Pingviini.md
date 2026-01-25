@@ -46,3 +46,30 @@ Tekstissä mainitaan `/etc` ja `/var/log` kriittisinä paikkoina tiedon etsimise
 ```bash
 sudo apt-get update
 sudo apt-get install -y micro
+
+---
+
+## b) Apt. Asenna kolme itsellesi uutta komentoriviohjelmaa.
+
+21:00 - sudo apt-get install -y btop ncdu httpie
+
+### btop
+Käynnistin ohjelman komennolla `btop`.  
+Ohjelma näyttää prosessorien kuorman, muistin käytön ja verkkoliikenteen erittäin selkeässä TUI-rajapinnassa.
+
+![Live keyboard layout](https://github.com/user-attachments/assets/6b4373f8-e09c-4887-bfc6-8c0f189109f5)
+
+### ncdu
+Kokeilin levynkäytön analysointia kotihakemistossani komennolla `ncdu`.  
+Se on huomattavasti nopeampi ja selkeämpi kuin perinteinen `du -sh`.
+
+![Live keyboard layout](https://github.com/user-attachments/assets/29c6407d-7e30-403a-8953-f4bd8ee034dc)
+
+![Live keyboard layout](https://github.com/user-attachments/assets/038507f1-d6b9-40e6-bcaa-f31ce2ea2045)
+
+### httpie
+Testasin ohjelmaa tekemällä GET-pyynnön julkiseen API:in komennolla  
+`http https://api.github.com`.  
+Ohjelma värittää JSON-tulosteen automaattisesti, mikä helpottaa lukemista.
+
+![Live keyboard layout](https://github.com/user-attachments/assets/f6a69c9a-dd78-49b3-bd66-49ec5882b69d)
