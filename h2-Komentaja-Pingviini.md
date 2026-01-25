@@ -48,6 +48,9 @@ sudo apt-get install -y micro
 
 **Tulos:** Micro asentui ongelmitta ja on nyt käytettävissä komennolla `micro`.
 
+![micro](https://github.com/user-attachments/assets/d0d84e40-53ea-4359-84ed-c73cace32a66)
+
+
 ---
 
 ## b) Apt
