@@ -202,3 +202,10 @@ sudo lshw -short -sanitize
 **Storage (Disk):** Virtuaalinen kiintolevy tunnistuu nimellä 64GB VBOX HARDDISK.
 
 ![lshw-listaus laitteistosta](https://github.com/user-attachments/assets/1b8556ab-0d50-438a-a4cb-2efbf99965f9)
+
+---
+
+## Lähteet ja työkalut
+
+* Karvinen, Tero 2020: [Command line basics revisited](https://terokarvinen.com/2020/command-line-basics-revisited/)
+* Raportin rakenteen jäsentelyssä ja tekstin muotoilussa on hyödynnetty Gemini-tekoälyä.
