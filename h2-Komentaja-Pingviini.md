@@ -158,3 +158,21 @@ grep -in "linux" /etc/os-release
 **Havainto:** `-i`-vipu on hyödyllinen, jos ei ole varma kirjoitusasusta, ja `-n` kertoo tarkalleen, millä rivillä osuma on.
 
 ![grep-esimerkkejä terminaalissa](https://github.com/user-attachments/assets/5e8bc792-4c33-49d0-ac8f-440225ad3ba3)
+
+## e) Pipe
+*Tehtävä: Näytä esimerkki putkista (pipes, "|").*
+
+**01:00** – Testasin putkien käyttöä.
+
+### Esimerkki: Usean komennon ketjutus
+
+Putkia voi käyttää myös useita peräkkäin. Etsin `/etc`-hakemistosta kaikki tiedostot, joiden nimessä on "conf", ja poimin niistä viisi viimeistä.
+
+```bash
+ls /etc | grep "conf" | tail -n 5
+
+```
+
+**Havainto:** Ensimmäinen putki suodattaa listan ja toinen rajoittaa näytettävien rivien määrän.
+
+![Pipe-komennon ketjutus](https://github.com/user-attachments/assets/e132f170-14de-439e-b5b2-c7ef628f07f7)
