@@ -157,4 +157,4 @@ grep -in "linux" /etc/os-release
 
 **Havainto:** `-i`-vipu on hyödyllinen, jos ei ole varma kirjoitusasusta, ja `-n` kertoo tarkalleen, millä rivillä osuma on.
 
-<img width="1556" height="649" alt="kuva8" src="https://github.com/user-attachments/assets/5e8bc792-4c33-49d0-ac8f-440225ad3ba3" />
+![grep-esimerkkejä terminaalissa](https://github.com/user-attachments/assets/5e8bc792-4c33-49d0-ac8f-440225ad3ba3)
