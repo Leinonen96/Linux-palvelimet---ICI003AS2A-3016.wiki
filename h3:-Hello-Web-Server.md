@@ -231,4 +231,4 @@ Analysoin vastauksesta seuraavat keskeiset rivit:
 - Karvinen, T. 2018. [Name Based Virtual Hosts on Apache – Multiple Websites to Single IP Address](https://terokarvinen.com/2018/04/10/name-based-virtual-hosts-on-apache-multiple-websites-to-single-ip-address/)
 - Apache HTTP Server. [Log Files](https://httpd.apache.org/docs/2.4/logs.html)
 - Apache HTTP Server. [mod_log_config](https://httpd.apache.org/docs/2.4/mod/mod_log_config.html)
-- Tiedoston aja tekstin jäsentelyssä on hyödynnetty Claude Sonnet tekoälyä
+- Tekstin jäsentelyssä on hyödynnetty Claude Sonnet tekoälyä
