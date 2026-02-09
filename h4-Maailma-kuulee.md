@@ -50,7 +50,7 @@
 
 Valitsin käyttöjärjestelmäksi **Debian 13 x64**, koska se on tuttu edellisiltä viikoilta ja toimii hyvin palvelinkäytössä. Sijainniksi valitsin **Amsterdam (AMS3)**, se on lähimpänä Suomea tarjolla olevista vaihtoehdoista, mikä tarkoittaa pienempää viivettä.
 
-<img width="1276" height="1797" alt="DigitalOcean region ja image valinta" src="https://github.com/user-attachments/assets/8f8f5c00-6399-4b38-a353-6c5260eeca01" />
+![DigitalOcean region ja image valinta](https://github.com/user-attachments/assets/8f8f5c00-6399-4b38-a353-6c5260eeca01)
 
 Palvelintyypiksi valitsin **Basic (Shared CPU)** ja paketin, jossa on 1 GB RAM, 25 GB SSD ja 1000 GB siirtodataa kuukaudessa. Hinta on 6 dollaria kuussa, mikä on ihan järkevä harjoituskäyttöön.
 
@@ -67,11 +67,11 @@ notepad .ssh\id_ed25519.pub
 
 Kopioin avaimen sisällön ja liitin sen DigitalOceanin "SSH Keys" -kohtaan. Annoin palvelimelle nimeksi `tuomas-debian-server`.
 
-<img width="1279" height="1278" alt="SSH key ja hostname" src="https://github.com/user-attachments/assets/2e05805f-ccc5-40a4-ac06-033a09006056" />
+![SSH key ja hostname](https://github.com/user-attachments/assets/2e05805f-ccc5-40a4-ac06-033a09006056)
 
 **00:05** – Klikkasin "Create Droplet" ja odottelin hetken. Palvelin luotiin noin minuutissa ja sain IP-osoitteen **64.227.70.95**.
 
-<img width="1309" height="383" alt="Luotu droplet" src="https://github.com/user-attachments/assets/2605c862-0a3a-473f-9aaa-abcc5e1b563a" />
+![Luotu droplet](https://github.com/user-attachments/assets/2605c862-0a3a-473f-9aaa-abcc5e1b563a)
 
 Kokeilin heti yhteyttä terminaalista:
 
@@ -79,7 +79,7 @@ Kokeilin heti yhteyttä terminaalista:
 ssh root@64.227.70.95
 ```
 
-<img width="991" height="309" alt="Ensimmäinen SSH-yhteys" src="https://github.com/user-attachments/assets/164dcac6-2582-4013-9a0d-d9200a6317ff" />
+![Ensimmäinen SSH-yhteys](https://github.com/user-attachments/assets/164dcac6-2582-4013-9a0d-d9200a6317ff)
 
 SSH kysyi luotetaanko palvelimen sormenjälkeen, vastasin `yes`. Yhteys muodostui onnistuneesti ja näin Debianin tervetuloviestin. Palvelin on pystyssä!
 
@@ -97,7 +97,7 @@ apt-get update
 
 Päivitys sujui nopeasti. Seuraavaksi loin itselleni oman käyttäjätunnuksen, koska root-tunnuksen jatkuva käyttö on huono tapa tietoturvan kannalta:
 
-<img width="980" height="827" alt="apt-get update ja adduser" src="https://github.com/user-attachments/assets/09c2727e-0661-4294-b82c-3cf0c4839ccb" />
+![apt-get update ja adduser](https://github.com/user-attachments/assets/09c2727e-0661-4294-b82c-3cf0c4839ccb)
 
 ```bash
 adduser tuomas
@@ -145,7 +145,7 @@ exit
 ssh tuomas@64.227.70.95
 ```
 
-<img width="989" height="489" alt="SSH-avaimen kopiointi ja testaus" src="https://github.com/user-attachments/assets/04291f39-6f34-4ac6-be76-4acd7e6a5f96" />
+![SSH-avaimen kopiointi ja testaus](https://github.com/user-attachments/assets/04291f39-6f34-4ac6-be76-4acd7e6a5f96)
 
 Nyt yhteys toimii! Pääsin sisään tuomas-käyttäjänä ilman salasanaa, vain SSH-avaimen avulla.
 
@@ -166,7 +166,7 @@ sudo ufw enable
 
 Järjestelmä varoitti, että komento saattaa häiritä olemassa olevia SSH-yhteyksiä. Vastasin `y` (yes), koska tein reiän jo ensin. Palomuuri on nyt aktiivinen.
 
-<img width="1041" height="799" alt="Palomuurin asennus ja käyttöönotto" src="https://github.com/user-attachments/assets/fada78e8-2d78-43fd-81de-81abe9979fdd" />
+![Palomuurin asennus ja käyttöönotto](https://github.com/user-attachments/assets/fada78e8-2d78-43fd-81de-81abe9979fdd)
 
 Palomuuri on aktiivinen ja portti 22/tcp on auki molemmille protokollaversioille (IPv4 ja IPv6).
 
@@ -199,7 +199,7 @@ sudo nano /etc/ssh/sshd_config
 
 Avasin tiedoston nanolla ja etsin rivin `#PermitRootLogin prohibit-password`. Muutin sen muotoon `PermitRootLogin no` (poistin risuaidan ja vaihdoin arvon). Tämä estää root-kirjautumisen kokonaan SSH:n kautta, vaikka oikea avain olisi käytössä.
 
-<img width="289" height="211" alt="SSH konfiguraatio - PermitRootLogin no" src="https://github.com/user-attachments/assets/16e094e3-2610-4a1a-9ba9-0059c1a69f11" />
+![SSH konfiguraatio - PermitRootLogin no](https://github.com/user-attachments/assets/16e094e3-2610-4a1a-9ba9-0059c1a69f11)
 
 Tallensin muutokset `Ctrl+O` ja suljin nanon `Ctrl+X`. Jotta muutos tulee voimaan, käynnistin SSH-palvelun uudelleen:
 
@@ -229,7 +229,7 @@ sudo apt-get install apache2 -y
 
 `-y` -lippu hyväksyy asennuksen automaattisesti ilman vahvistuskysymystä. Asennus latasi useita paketteja ja sujui muutamassa sekunnissa.
 
-<img width="981" height="162" alt="Apache2 asennus" src="https://github.com/user-attachments/assets/90977f18-14b5-4074-af3d-5efbe84c85df" />
+![Apache2 asennus](https://github.com/user-attachments/assets/90977f18-14b5-4074-af3d-5efbe84c85df)
 
 Jotta Apache olisi saavutettavissa Internetistä, palomuuri tarvitsee reiän HTTP-liikenteelle (portti 80):
 
@@ -247,7 +247,7 @@ echo "Moi Tämä on uusi etusivu." | sudo tee /var/www/html/index.html
 
 Komento korvaa Apachen testisivun (`/var/www/html/index.html`) omalla tekstillä. `tee`-komento kirjoittaa sisällön tiedostoon sudo-oikeuksilla.
 
-<img width="909" height="173" alt="Portin avaus ja etusivun korvaus" src="https://github.com/user-attachments/assets/413b2aa7-c522-4a30-b39e-0f806d65be77" />
+![Portin avaus ja etusivun korvaus](https://github.com/user-attachments/assets/413b2aa7-c522-4a30-b39e-0f806d65be77)
 
 Kokeilin selaimella puhelimellani osoitetta `http://64.227.70.95`, sivu avautui! Tosin ääkköset näkyivät väärin ("TÃ¤mÃ¤"), mikä johtuu puuttuvasta merkistökoodauksesta. Palvelin on kuitenkin pystyssä ja vastaa julkisesti Internetistä.
 
@@ -277,7 +277,7 @@ Konfiguraatiossa määritin:
 - `DocumentRoot /home/tuomas/public_html` - sivujen sijainti
 - `<Directory>` -lohko antaa Apachelle luvan lukea kotihakemistosta
 
-<img width="511" height="224" alt="Virtual Host konfiguraatio" src="https://github.com/user-attachments/assets/ddc2d2e7-fc8a-4316-9ad5-311ade0c6d2f" />
+![Virtual Host konfiguraatio](https://github.com/user-attachments/assets/ddc2d2e7-fc8a-4316-9ad5-311ade0c6d2f)
 
 Otin oletussivuston pois käytöstä ja uuden tuomas-sivuston käyttöön:
 
@@ -287,11 +287,11 @@ sudo a2ensite tuomas.conf
 sudo systemctl restart apache2
 ```
 
-<img width="777" height="248" alt="Sivuston aktivointi" src="https://github.com/user-attachments/assets/ec38b962-213b-46c3-9efa-0215b675dfea" />
+![Sivuston aktivointi](https://github.com/user-attachments/assets/ec38b962-213b-46c3-9efa-0215b675dfea)
 
 **02:25** – Kokeilin selaimella, mutta sain virheen "Forbidden". Apache ei päässyt lukemaan kotihakemistoani, koska kotihakemistolla ja public_html:llä ei ollut execute-oikeuksia:
 
-<img width="524" height="166" alt="Forbidden-virhe" src="https://github.com/user-attachments/assets/a1034fa5-bcd7-4132-be55-fe74579394e9" />
+![Forbidden-virhe](https://github.com/user-attachments/assets/a1034fa5-bcd7-4132-be55-fe74579394e9)
 
 Korjasin asian antamalla execute-oikeudet:
 
