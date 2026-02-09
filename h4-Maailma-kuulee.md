@@ -249,7 +249,7 @@ Komento korvaa Apachen testisivun (`/var/www/html/index.html`) omalla tekstillä
 
 Kokeilin selaimella puhelimellani osoitetta `http://64.227.70.95`, sivu avautui! Tosin ääkköset näkyivät väärin ("TÃ¤mÃ¤"), mikä johtuu puuttuvasta merkistökoodauksesta. Palvelin on kuitenkin pystyssä ja vastaa julkisesti Internetistä.
 
-![Etusivu selaimessa](https://github.com/user-attachments/assets/1d242ce3-6885-4bf1-be0e-1ed267033f57)
+<img width="300" alt="Etusivu selaimessa" src="https://github.com/user-attachments/assets/1d242ce3-6885-4bf1-be0e-1ed267033f57" />
 
 ---
 
@@ -300,7 +300,7 @@ chmod +x /home/tuomas/public_html
 
 Nyt sivu toimi! Selaimessa näkyi "Tervetuloa Tuomaksen Virtual Host -sivulle!" Se näkyy suoraan osoitteessa `http://64.227.70.95` nimestä riippumatta. Nyt voin muokata kotisivujani normaalina käyttäjänä ilman sudoa ja tiedostot ovat omassa kotihakemistossani.
 
-![Virtual Host toimii](https://github.com/user-attachments/assets/0b4fe39e-f49f-4ee6-bc22-347b863f5b5b)
+<img width="300" alt="Virtual Host toimii" src="https://github.com/user-attachments/assets/0b4fe39e-f49f-4ee6-bc22-347b863f5b5b" />
 
 ---
 
