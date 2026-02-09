@@ -157,7 +157,7 @@ Nyt yhteys toimii! Pääsin sisään tuomas-käyttäjänä ilman salasanaa, vain
 sudo apt-get install ufw
 ```
 
-Asennus sujui nopeasti. Ennen kuin kytken palomuurin päälle, on **kriittisen tärkeää** tehdä reikä SSH-porttiin. Jos en tee tätä, lukitsen itseni ulos palvelimelta:
+Asennus sujui nopeasti. Ennen kuin kytken palomuurin päälle, on kriittisen tärkeää tehdä reikä SSH-porttiin. Jos en tee tätä, lukitsen itseni ulos palvelimelta:
 
 ```bash
 sudo ufw allow 22/tcp
@@ -197,7 +197,7 @@ Tämän jälkeen root-tunnuksella ei voi enää kirjautua lainkaan, vaikka joku 
 sudo nano /etc/ssh/sshd_config
 ```
 
-Avasin tiedoston nanolla ja etsin rivin `#PermitRootLogin prohibit-password`. Muutin sen muotoon `PermitRootLogin no` (poistin risuaidan ja vaihdoin arvon). Tämä estää root-kirjautumisen kokonaan SSH:n kautta, vaikka oikea avain olisi käytössä.
+Avasin tiedoston nanolla ja etsin rivin `#PermitRootLogin`. Muutin sen muotoon `PermitRootLogin no`. Tämä estää root-kirjautumisen kokonaan SSH:n kautta, vaikka oikea avain olisi käytössä.
 
 ![SSH konfiguraatio - PermitRootLogin no](https://github.com/user-attachments/assets/16e094e3-2610-4a1a-9ba9-0059c1a69f11)
 
@@ -207,7 +207,7 @@ Tallensin muutokset `Ctrl+O` ja suljin nanon `Ctrl+X`. Jotta muutos tulee voimaa
 sudo systemctl restart ssh
 ```
 
-Yhteys pysyi päällä, hyvä merkki! Nyt root-kirjautuminen on estetty kahdella tavalla: tilin lukitus ja SSH-kielto.
+Yhteys pysyi päällä, root-kirjautuminen on estetty kahdella tavalla: tilin lukitus ja SSH-kielto.
 
 **01:43** – Käynnistin palvelimen vielä uudelleen, jotta uusi kernel tulee käyttöön:
 
@@ -226,8 +226,6 @@ Yhteys katkesi, kuten pitikin. Odotin hetken ja kirjauduin takaisin sisään. Pa
 ```bash
 sudo apt-get install apache2 -y
 ```
-
-`-y` -lippu hyväksyy asennuksen automaattisesti ilman vahvistuskysymystä. Asennus latasi useita paketteja ja sujui muutamassa sekunnissa.
 
 ![Apache2 asennus](https://github.com/user-attachments/assets/90977f18-14b5-4074-af3d-5efbe84c85df)
 
