@@ -55,9 +55,10 @@ Lisäsin A-tietueen osoittamaan DigitalOcean-palvelimeni IP-osoitteeseen (64.227
 
 Testasin molemmat alidomainit selaimella ja ne avaavat saman sivun kuin päädomain.
 
-![linux.tuomasleinonen.store selaimessa](https://github.com/user-attachments/assets/57cf15b6-2ccf-42b5-b36a-1c3177a0180a)
+![linux.tuomasleinonen.store selaimessa](https://github.com/user-attachments/assets/cccac976-5693-4d85-8b05-1a18ede8211f)
 
-![testi.tuomasleinonen.store selaimessa](https://github.com/user-attachments/assets/cccac976-5693-4d85-8b05-1a18ede8211f)
+![testi.tuomasleinonen.store selaimessa](https://github.com/user-attachments/assets/b82ffc35-a56e-4860-a981-1564383a2b87)
+
 
 ### c) DNS-tietojen tutkiminen
 *host ja dig -komentojen käyttö.*
@@ -69,7 +70,7 @@ sudo apt-get update
 sudo apt-get install -y dnsutils
 ```
 
-![host ja dig command not found](https://github.com/user-attachments/assets/b82ffc35-a56e-4860-a981-1564383a2b87)
+![host ja dig command not found](https://github.com/user-attachments/assets/57cf15b6-2ccf-42b5-b36a-1c3177a0180a)
 
 Perehdyin työkalujen toimintaan konsultoimalla niiden ohjekirjoja (`man host` ja `man dig`).
 
