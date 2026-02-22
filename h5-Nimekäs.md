@@ -138,7 +138,7 @@ dig google.com
 **Analyysi:**
 
 - **TTL-vertailu** Googlen TTL oli kyselyhetkellä vain 183 sekuntia. Lyhyt TTL mahdollistaa liikennejärjestelyjen muuttamisen lähes reaaliajassa.
-- **Kuormantasaus** Peräkkäiset kyselyt antoivat eri IP-osoitteita kuten 172.217.23.238 ja 172.217.168.238. Tämä todistaa Round Robin DNS:n käytön.
+- **Kuormantasaus** Peräkkäiset kyselyt antoivat eri IP-osoitteita kuten 172.217.23.238 ja 172.217.168.238. Tämä todistaa Round Robin DNS:n käytön eli että nimipalvelin palauttaa useita IP-osoitteita vuorotellen. Kun käyttäjä tekee DNS-kyselyn, palvelin antaa yhden osoitteen listasta. Seuraavalla kyselyllä voi tulla eri osoite. Liikenne jakautuu useille palvelimille ja kuormaa voidaan tasata automaattisesti.
 - **IPv6** Googlella on käytössään AAAA-tietue eli IPv6. Tämä näkyi `host`-komennon tulosteessa.
 
 
@@ -150,4 +150,5 @@ dig google.com
 - NameCheap. [How to register a domain name](https://www.namecheap.com/support/knowledgebase/article.aspx/10072/35/how-to-register-a-domain-name/)
 - PhoenixNAP. [Linux dig Command Examples](https://phoenixnap.com/kb/linux-dig-command-examples)
 - DNSimple. [Differences between A and CNAME records](https://support.dnsimple.com/articles/differences-a-cname-records/)
+- Wikipedia. [Round-robin DNS](https://en.wikipedia.org/wiki/Round-robin_DNS)
 - Tekstin jäsentelyssä on hyödynnetty Claude tekoälyä
