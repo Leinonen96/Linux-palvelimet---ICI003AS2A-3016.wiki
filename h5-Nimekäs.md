@@ -92,11 +92,11 @@ host testi.tuomasleinonen.store
 dig testi.tuomasleinonen.store
 ```
 
-![host ja dig tuomasleinonen.store](https://github.com/user-attachments/assets/848c4d0b-d4a3-41fb-ab78-e95291f2ea69)
+![host ja dig tuomasleinonen.store](https://github.com/user-attachments/assets/b2e3dd64-adb4-41b0-90ef-a9caa66b1a11)
 
-![host ja dig linux.tuomasleinonen.store](https://github.com/user-attachments/assets/7ae7ab89-542a-47ff-84d7-8ba643158e5a)
+![host ja dig linux.tuomasleinonen.store](https://github.com/user-attachments/assets/f1e4e1a4-5430-493e-bada-857626de12a0)
 
-![host ja dig testi.tuomasleinonen.store](https://github.com/user-attachments/assets/214e70ef-1bb1-44e4-9b89-d92a8cdb2e5c)
+![host ja dig testi.tuomasleinonen.store](https://github.com/user-attachments/assets/1e5c852f-3c3d-4d36-9865-6c50ba78c40f)
 
 **Analyysi:**
 
@@ -114,7 +114,7 @@ host linux.fi
 dig linux.fi
 ```
 
-![host ja dig linux.fi](https://github.com/user-attachments/assets/996de44e-6a89-4b49-b54c-434a752dfecf)
+![host ja dig linux.fi](https://github.com/user-attachments/assets/bdfaf184-a88c-42a8-a9bf-bf2e9f4eb054)
 
 **Analyysi:**
 
@@ -132,7 +132,7 @@ host google.com
 dig google.com
 ```
 
-![host ja dig google.com](https://github.com/user-attachments/assets/462f93ac-10f0-4298-92f6-a4f58f4feb58)
+![host ja dig google.com](https://github.com/user-attachments/assets/48b82fdb-f6f9-4a77-b0a7-de034c73e2a7)
 
 **Analyysi:**
 
