@@ -4,7 +4,6 @@
 - **Tekijä:** Tuomas Leinonen
 - **Kurssi:** Linux palvelimet 2026
 - **Aloitettu:** 01.03.2026 klo 17:30
-- **Päättynyt:** 01.03.2026 klo 20:30
 
 ### Isäntäkone (Host)
 - Windows 11 Pro
