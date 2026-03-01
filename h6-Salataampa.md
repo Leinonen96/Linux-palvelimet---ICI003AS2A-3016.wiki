@@ -4,6 +4,7 @@
 - **Tekijä:** Tuomas Leinonen
 - **Kurssi:** Linux palvelimet 2026
 - **Aloitettu:** 01.03.2026 klo 17:30
+- **Päättynyt:** 01.03.2026 klo 20:30
 
 ### Isäntäkone (Host)
 - Windows 11 Pro
@@ -230,3 +231,12 @@ Testi vahvistaa, että palvelin lähettää oikean HSTS-otsikon (`Strict-Transpo
 2. **HSTS varmistaa salatun yhteyden:** Selain ei koskaan edes yritä suojaamatonta HTTP-yhteyttä, joten "postikortti-tilannetta" ei pääse syntymään. Kaikki liikenne kulkee pakotetusti HTTPS:n kautta.
 
 Näiden suojausten ansiosta palvelimeni täyttää nykyaikaiset tietoturvavaatimukset ja sai SSL Labsin A+ -arvosanan.
+
+---
+
+## Lähteet
+
+- Let's Encrypt. 2024. [How It Works](https://letsencrypt.org/how-it-works/)
+- Apache Software Foundation. [Apache HTTP Server Version 2.4: SSL/TLS Strong Encryption: How-To](https://httpd.apache.org/docs/2.4/ssl/ssl_howto.html#configexample)
+- HTTP Strict Transport Security (HSTS). [HSTS Preload List Submission](https://hstspreload.org/)
+- Tekstin jäsentelyssä on hyödynnetty Claude Sonnet tekoälyä
