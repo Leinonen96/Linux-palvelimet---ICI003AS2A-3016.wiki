@@ -58,8 +58,7 @@ sudo ufw allow 443/tcp
 
 **Apache-konfiguraation päivitys:** Muokkasin tiedostoa `/etc/apache2/sites-available/tuomas.conf` ja lisäsin `ServerName` sekä `ServerAlias` -direktiivit, jotta Apache osaa vastata oikeilla verkkotunnuksilla.
 
-![Apache ServerName ja ServerAlias konfiguraatio]()
-<!-- Image 6: Apache config showing ServerName tuomasleinonen.store and ServerAlias lines -->
+![Apache ServerName ja ServerAlias konfiguraatio](https://github.com/user-attachments/assets/3084bdc2-04ea-485a-b30f-762d62fe0d07)
 
 #### TLS-sertifikaatin hankinta
 
@@ -76,8 +75,7 @@ Suoritin sertifikaatin hankinnan kaikille kolmelle domainille yhdellä komennoll
 sudo certbot --apache -d tuomasleinonen.store -d linux.tuomasleinonen.store -d testi.tuomasleinonen.store
 ```
 
-![Certbot TLS-sertifikaatin hankinta]()
-<!-- Image 7: Terminal showing certbot execution, email entry, and "Congratulations!" message -->
+![Certbot TLS-sertifikaatin hankinta](https://github.com/user-attachments/assets/a23cad86-44ee-480d-9baf-f927f2ff252d)
 
 #### Osoitus toimivuudesta
 
@@ -87,8 +85,7 @@ sudo certbot --apache -d tuomasleinonen.store -d linux.tuomasleinonen.store -d t
 - **Turvallisuusindikaattori:** Selaimen osoitepalkissa näkyy "https" ja suojausindikaattori (maapallokuvake), joka vahvistaa yhteyden olevan salattu.
 - **Sertifikaatin tiedot:** Certbot tallensi sertifikaatit polkuun `/etc/letsencrypt/live/tuomasleinonen.store/`. Sertifikaatti on voimassa 90 päivää (30.5.2026 asti), ja Certbot on asettanut automaattisen uusimisen taustalle.
 
-![Sivusto HTTPS-yhteydellä selaimessa]()
-<!-- Image 5: Browser showing https://tuomasleinonen.store with lock icon -->
+![Sivusto HTTPS-yhteydellä selaimessa](https://github.com/user-attachments/assets/ef173c0b-11d2-4d26-9b34-f6fdec227a5a)
 
 
 ### b) A-rating (Päivitetty: A+)
@@ -104,7 +101,7 @@ sudo certbot --apache -d tuomasleinonen.store -d linux.tuomasleinonen.store -d t
 - **Forward Secrecy:** Käytössä. Tämä tarkoittaa että yksittäiset istunnot pysyvät suojattuina, vaikka palvelimen pääavain paljastuisi myöhemmin.
 - **Vahvat salausalgoritmit:** Käytössä modernit cipher suites (salausmenetelmät) kuten TLS_AES_256_GCM_SHA384.
 
-![SSL Labs A-arvosana](uploaded file image_b0277e.png)
+![SSL Labs A-arvosana](https://github.com/user-attachments/assets/bd9e9270-ae06-4a5d-bdfd-a49dd22dec11)
 
 #### Parannustyö: HSTS-käyttöönotto
 
@@ -135,15 +132,15 @@ Käynnistin Apachen uudelleen muutosten voimaansaattamiseksi:
 sudo systemctl restart apache2
 ```
 
-![HSTS header konfiguraatiotiedostossa]()
+![HSTS header konfiguraatiotiedostossa](https://github.com/user-attachments/assets/9744531f-819e-4701-9d0f-0a99537e78f8)
 
-![HSTS-konfigurointi terminaalissa]()
+![HSTS-konfigurointi terminaalissa](https://github.com/user-attachments/assets/cfc3c8ec-a2c2-4bfc-b131-856c44d7596d)
 
 #### Lopputulos: Arvosana A+
 
 **19:15** Uusi testi vahvisti turvallisuuden parantuneen maksimitasolle. SSL Labs antoi nyt arvosanan **A+**.
 
-![SSL Labs A+ -arvosana HSTS:n kanssa](uploaded file image_afa75e.png)
+![SSL Labs A+ -arvosana HSTS:n kanssa](https://github.com/user-attachments/assets/e22341a1-7142-4321-bc3e-5ccdc065b03e)
 
 **Keskeiset havainnot:**
 
@@ -161,6 +158,8 @@ sudo systemctl restart apache2
 
 **19:35** Loin palvelimelle yksinkertaisen HTML-lomakkeen (`login.html` polkuun `~/public_html/`), joka sisältää tekstikentän käyttäjätunnukselle ja salasanakentän. Lomake on otsikoltaan "Kirjaudu sisään (VAARA: Suojaamaton)" varoittaen suojaamattomuudesta. Koska palvelimellani on käytössä HSTS, selain pakottaa HTTPS-yhteyden domain-nimeä käytettäessä. Testasin sieppausta siksi suoraan palvelimen IP-osoitteen (64.227.70.95, palvelimen numeerinen verkko-osoite) kautta, jolloin liikenne kulkee suojaamattomana HTTP-portissa 80.
 
+![Suojaamaton HTML-lomake](https://github.com/user-attachments/assets/8b8b478f-d9bd-4c2d-a1ba-943e3afe427a)
+
 #### 2. Liikenteen sieppaus (ngrep)
 
 **19:40** Käytin liikenteen seuraamiseen `ngrep`-työkalua. Ensin asensin sen palvelimelle:
@@ -168,6 +167,8 @@ sudo systemctl restart apache2
 ```bash
 sudo apt-get update && sudo apt-get install -y ngrep
 ```
+
+![ngrep-työkalun asennus](https://github.com/user-attachments/assets/8691c979-60d5-40b1-8eef-293ac9b08ef8)
 
 Tämän jälkeen käynnistin liikenteen kuuntelun. Komento kuuntelee kaikkea porttiin 80 saapuvaa liikennettä ja näyttää sen ihmisluettavassa muodossa:
 
@@ -185,13 +186,11 @@ Työkalu alkoi kuunnella kaikilla verkkorajapinnoilla (`interface: any`) ja suod
 curl -d "username=tuomas&password=SalainenSalasana123" http://64.227.70.95/login.html
 ```
 
-![Tietojen lähettäminen curl-komennolla IP-osoitteeseen](uploaded file image_af4244.png)
-
 #### 4. Havainnot
 
 Heti kun lähetin tiedot, ne ilmestyivät palvelimen päätteelle ngrep-tulosteeseen täysin selväkielisinä.
 
-![ngrep-sieppaus, jossa näkyy käyttäjätunnus ja salasana selväkielisenä](uploaded file image_af4261.png)
+![ngrep-sieppaus, jossa näkyy käyttäjätunnus ja salasana selväkielisenä](https://github.com/user-attachments/assets/e998e24b-aa04-4f51-8a31-fade2003e08b)
 
 **Mitä näkyy sieppauksessa:**
 
@@ -213,13 +212,17 @@ Tämä oli todella pelottava oivallus. Ilman salausta tilanne on vakava:
 
 #### 6. Varmistus: HSTS estää ongelman
 
+**20:00** Lopuksi testasin liikenteen sieppausta suojatussa portissa 443. Toisin kuin suojaamattomassa testissä, tässä ngrep-tulosteessa ei näkynyt enää mitään luettavaa tietoa, vaan ainoastaan salattua binääridataa. Tämä vahvistaa, että TLS-salaus suojaa käyttäjän tiedot tehokkaasti ja tekee passiivisesta kuuntelusta hyödytöntä.
+
+![ngrep-sieppaus salatusta HTTPS-liikenteestä portissa 443](https://github.com/user-attachments/assets/2fd2fe6b-12c6-40ef-8a4a-3b09d3f235bd)
+
 **20:15** Halusin varmistaa, että kohdan b) aikana käyttöönottamani HSTS todella suojaa käyttäjiä. Testasin palvelimen vastauksen curl-komennolla:
 
 ```bash
 curl -I https://tuomasleinonen.store
 ```
 
-![curl -I -testi näyttää HSTS-otsikon]()
+![curl -I -testi näyttää HSTS-otsikon](https://github.com/user-attachments/assets/488f1a0c-8eab-4060-b8b2-c9f54e1fa59d)
 
 Testi vahvistaa, että palvelin lähettää oikean HSTS-otsikon (`Strict-Transport-Security: max-age=63072000; includeSubDomains; preload`). Yhdistettynä TLS 1.3 -salaukseen tämä estää kohdassa c) havaitun tietojen sieppauksen kahdella tavalla:
 
@@ -228,14 +231,3 @@ Testi vahvistaa, että palvelin lähettää oikean HSTS-otsikon (`Strict-Transpo
 2. **HSTS varmistaa salatun yhteyden:** Selain ei koskaan edes yritä suojaamatonta HTTP-yhteyttä, joten "postikortti-tilannetta" ei pääse syntymään. Kaikki liikenne kulkee pakotetusti HTTPS:n kautta.
 
 Näiden suojausten ansiosta palvelimeni täyttää nykyaikaiset tietoturvavaatimukset ja sai SSL Labsin A+ -arvosanan.
-<img width="1064" height="845" alt="certbotInstall" src="https://github.com/user-attachments/assets/a23cad86-44ee-480d-9baf-f927f2ff252d" />
-<img width="685" height="365" alt="serverName%Alias" src="https://github.com/user-attachments/assets/3084bdc2-04ea-485a-b30f-762d62fe0d07" />
-<img width="665" height="160" alt="httpS_Secure" src="https://github.com/user-attachments/assets/ef173c0b-11d2-4d26-9b34-f6fdec227a5a" />
-<img width="1090" height="1834" alt="Qualys_SSL_Report" src="https://github.com/user-attachments/assets/bd9e9270-ae06-4a5d-bdfd-a49dd22dec11" />
-<img width="890" height="100" alt="StrictHeader" src="https://github.com/user-attachments/assets/9744531f-819e-4701-9d0f-0a99537e78f8" />
-<img width="1092" height="688" alt="A+" src="https://github.com/user-attachments/assets/e22341a1-7142-4321-bc3e-5ccdc065b03e" />
-<img width="1066" height="233" alt="headerCode" src="https://github.com/user-attachments/assets/cfc3c8ec-a2c2-4bfc-b131-856c44d7596d" />
-<img width="604" height="212" alt="suojaamatonHTML" src="https://github.com/user-attachments/assets/8b8b478f-d9bd-4c2d-a1ba-943e3afe427a" />
-<img width="880" height="889" alt="ngrep" src="https://github.com/user-attachments/assets/e998e24b-aa04-4f51-8a31-fade2003e08b" />
-<img width="1000" height="669" alt="install_ngrep" src="https://github.com/user-attachments/assets/8691c979-60d5-40b1-8eef-293ac9b08ef8" />
-<img width="658" height="215" alt="curlToMySecureSite" src="https://github.com/user-attachments/assets/488f1a0c-8eab-4060-b8b2-c9f54e1fa59d" />
