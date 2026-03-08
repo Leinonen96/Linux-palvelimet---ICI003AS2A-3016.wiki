@@ -146,6 +146,7 @@ dig google.com
 
 ## Lähteet
 
+- Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/linux-palvelimet/
 - NameCheap. [How to connect a domain to a server or hosting](https://www.namecheap.com/support/knowledgebase/article.aspx/9837/46/how-to-connect-a-domain-to-a-server-or-hosting/)
 - NameCheap. [How to register a domain name](https://www.namecheap.com/support/knowledgebase/article.aspx/10072/35/how-to-register-a-domain-name/)
 - PhoenixNAP. [Linux dig Command Examples](https://phoenixnap.com/kb/linux-dig-command-examples)
