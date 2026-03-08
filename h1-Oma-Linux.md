@@ -152,5 +152,5 @@ Tehtävä suoritettiin onnistuneesti. Virtuaalikone on päivitetty, suojattu pal
 
 * Karvinen, Tero 2006: *Raportin kirjoittaminen*, https://terokarvinen.com/2006/raportin-kirjoittaminen-4/  
 * Karvinen, Tero 2021: *Install Debian on Virtualbox*, https://terokarvinen.com/2021/install-debian-on-virtualbox/  
-* Karvinen, T. 2026. Linux Palvelimet 2026 kevät. https://terokarvinen.com/linux-palvelimet/
+* Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/linux-palvelimet/
 * Raportin rakenteen jäsentelyssä on käytetty apuna Gemini-tekoälyä.
