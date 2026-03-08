@@ -227,6 +227,7 @@ Analysoin vastauksesta seuraavat keskeiset rivit:
 
 ## Lähteet
 
+- Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/linux-palvelimet/
 - Apache HTTP Server. [Name-based Virtual Host Support](https://httpd.apache.org/docs/2.4/vhosts/name-based.html)
 - Karvinen, T. 2018. [Name Based Virtual Hosts on Apache – Multiple Websites to Single IP Address](https://terokarvinen.com/2018/04/10/name-based-virtual-hosts-on-apache-multiple-websites-to-single-ip-address/)
 - Apache HTTP Server. [Log Files](https://httpd.apache.org/docs/2.4/logs.html)
