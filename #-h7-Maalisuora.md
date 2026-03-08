@@ -47,7 +47,7 @@ micro hello_bash.sh
 
 Skriptin sisältö:
 
-<img width="337" alt="Bash-skriptin sisältö micro-editorissa" src="https://github.com/user-attachments/assets/341faead-e83e-4479-a3cd-6b7df5a6da91" />
+<img width="337" alt="Bash-skriptin sisältö micro-editorissa" src="https://github.com/user-attachments/assets/974d67f0-2c90-4eae-9b6c-b2eea47ccb9d" />
 
 Tein skriptistä suoritettavan ja ajoin sen:
 
@@ -56,7 +56,7 @@ chmod +x hello_bash.sh
 ./hello_bash.sh
 ```
 
-<img width="718" alt="Bash-skriptin suoritus terminaalissa" src="https://github.com/user-attachments/assets/510f945a-8659-46df-b6c0-481e7193e7b7" />
+<img width="718" alt="Bash-skriptin suoritus terminaalissa" src="https://github.com/user-attachments/assets/21e9a569-a070-407b-bba0-29d0ce5ab059" />
 
 Skripti tulosti onnistuneesti: `Hello world Bash`
 
@@ -69,6 +69,9 @@ micro hello_python.py
 ```
 
 Ohjelman sisältö:
+
+<img width="335" alt="Python-ohjelman sisältö micro-editorissa" src="https://github.com/user-attachments/assets/fc08e165-08a1-425e-ae40-04540950abfd" />
+
 ```python
 print("Hello world Python")
 ```
@@ -78,6 +81,8 @@ Ajoin ohjelman Python 3 -tulkilla:
 ```bash
 python3 hello_python.py
 ```
+
+<img width="530" alt="Python-ohjelman suoritus terminaalissa" src="https://github.com/user-attachments/assets/57485f72-a10b-4b37-81f4-8ad5c40c765b" />
 
 Ohjelma tulosti: `Hello world Python`
 
@@ -90,6 +95,9 @@ micro hello_c.c
 ```
 
 Ohjelman sisältö:
+
+<img width="367" alt="C-ohjelman sisältö micro-editorissa" src="https://github.com/user-attachments/assets/a6cb772b-ca85-499d-a074-04f95d852af9" />
+
 ```c
 #include <stdio.h>
 
@@ -106,7 +114,7 @@ gcc hello_c.c -o hello_c
 ./hello_c
 ```
 
-<img width="534" alt="C-ohjelman kääntäminen GCC:llä ja suoritus" src="https://github.com/user-attachments/assets/f8cd50a4-6e33-4921-ad0a-b43a77c15112" />
+<img width="534" alt="C-ohjelman kääntäminen GCC:llä ja suoritus" src="https://github.com/user-attachments/assets/12f9d1c9-25ac-4d7b-8ffd-ec1884aa42c4" />
 
 Ohjelma tulosti: `Hello world C`
 
@@ -141,7 +149,7 @@ Tein skriptistä suoritettavan:
 chmod +x tervehdi
 ```
 
-<img width="592" alt="Komennon luominen, suoritusoikeuksien asetus ja siirto /usr/local/bin/" src="https://github.com/user-attachments/assets/fa60ad02-13fe-493f-8981-495f6b263983" />
+<img width="592" alt="Komennon luominen, suoritusoikeuksien asetus ja siirto /usr/local/bin/" src="https://github.com/user-attachments/assets/e068e606-f448-4514-8978-073b92a139af" />
 
 #### Komennon asentaminen järjestelmänlaajuisesti
 
@@ -160,7 +168,7 @@ cd /tmp
 tervehdi
 ```
 
-<img width="548" alt="Tervehdi-komennon testaus eri hakemistosta" src="https://github.com/user-attachments/assets/c13dcd7c-a5f5-4da0-8995-cace8ee57837" />
+<img width="548" alt="Tervehdi-komennon testaus eri hakemistosta" src="https://github.com/user-attachments/assets/2a5656f8-ef56-4038-a3aa-937a87c622ee" />
 
 Komento toimi onnistuneesti hakemistosta riippumatta ja tulosti: `Moro! Tämä on Tuomaksen oma järjestelmänlaajuinen komento.`
 
