@@ -235,6 +235,7 @@ Näiden suojausten ansiosta palvelimeni täyttää nykyaikaiset tietoturvavaatim
 
 ## Lähteet
 
+- Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/linux-palvelimet/
 - Let's Encrypt. 2024. [How It Works](https://letsencrypt.org/how-it-works/)
 - Apache Software Foundation. [Apache HTTP Server Version 2.4: SSL/TLS Strong Encryption: How-To](https://httpd.apache.org/docs/2.4/ssl/ssl_howto.html#configexample)
 - HTTP Strict Transport Security (HSTS). [HSTS Preload List Submission](https://hstspreload.org/)
