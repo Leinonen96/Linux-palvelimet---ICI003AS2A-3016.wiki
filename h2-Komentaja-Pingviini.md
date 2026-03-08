@@ -210,5 +210,6 @@ sudo lshw -short -sanitize
 
 ## Lähteet ja työkalut
 
+* Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/linux-palvelimet/
 * Karvinen, Tero 2020: [Command line basics revisited](https://terokarvinen.com/2020/command-line-basics-revisited/)
 * Raportin rakenteen jäsentelyssä ja tekstin muotoilussa on hyödynnetty Gemini-tekoälyä.
