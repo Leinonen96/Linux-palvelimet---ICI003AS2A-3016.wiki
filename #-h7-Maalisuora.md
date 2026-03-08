@@ -47,7 +47,7 @@ micro hello_bash.sh
 
 Skriptin sisältö:
 
-![Bash-skriptin sisältö](a_hellobash_hellobashfile.png)
+<img width="337" alt="Bash-skriptin sisältö micro-editorissa" src="https://github.com/user-attachments/assets/341faead-e83e-4479-a3cd-6b7df5a6da91" />
 
 Tein skriptistä suoritettavan ja ajoin sen:
 
@@ -56,7 +56,7 @@ chmod +x hello_bash.sh
 ./hello_bash.sh
 ```
 
-![Bash-skriptin ajo](a_hellobash_output.png)
+<img width="718" alt="Bash-skriptin suoritus terminaalissa" src="https://github.com/user-attachments/assets/510f945a-8659-46df-b6c0-481e7193e7b7" />
 
 Skripti tulosti onnistuneesti: `Hello world Bash`
 
@@ -106,7 +106,7 @@ gcc hello_c.c -o hello_c
 ./hello_c
 ```
 
-![C-ohjelman kääntö ja ajo](a_helloc.png)
+<img width="534" alt="C-ohjelman kääntäminen GCC:llä ja suoritus" src="https://github.com/user-attachments/assets/f8cd50a4-6e33-4921-ad0a-b43a77c15112" />
 
 Ohjelma tulosti: `Hello world C`
 
@@ -141,6 +141,8 @@ Tein skriptistä suoritettavan:
 chmod +x tervehdi
 ```
 
+<img width="592" alt="Komennon luominen, suoritusoikeuksien asetus ja siirto /usr/local/bin/" src="https://github.com/user-attachments/assets/fa60ad02-13fe-493f-8981-495f6b263983" />
+
 #### Komennon asentaminen järjestelmänlaajuisesti
 
 Siirsin komennon `/usr/local/bin/`-hakemistoon, joka on tarkoitettu paikallisesti asennetuille ohjelmille ja on kaikilla käyttäjillä $PATH-muuttujassa:
@@ -158,7 +160,7 @@ cd /tmp
 tervehdi
 ```
 
-![Tervehdi-komennon testaus](a_tervehdi.png)
+<img width="548" alt="Tervehdi-komennon testaus eri hakemistosta" src="https://github.com/user-attachments/assets/c13dcd7c-a5f5-4da0-8995-cace8ee57837" />
 
 Komento toimi onnistuneesti hakemistosta riippumatta ja tulosti: `Moro! Tämä on Tuomaksen oma järjestelmänlaajuinen komento.`
 
@@ -176,12 +178,3 @@ Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/li
 Karvinen, T. 2018. Hello World Python3, Bash, C, C++, Go, Lua, Ruby, Java – Programming Languages on Ubuntu 18.04. https://terokarvinen.com/2018/hello-python3-bash-c-c-go-lua-ruby-java-programming-languages-on-ubuntu-18-04/
 
 Karvinen, T. 2007. Shell Scripting. https://terokarvinen.com/2007/12/04/shell-scripting-4/
-
-<img width="592" height="82" alt="CreationOfNewCommandAndExeRights MVToBin" src="https://github.com/user-attachments/assets/fa60ad02-13fe-493f-8981-495f6b263983" />
-<img width="534" height="95" alt="TestCPrintProgramAfterGCCImage" src="https://github.com/user-attachments/assets/f8cd50a4-6e33-4921-ad0a-b43a77c15112" />
-<img width="367" height="182" alt="MicroCPrintFunctionPrintImage" src="https://github.com/user-attachments/assets/7f59c217-0d63-499d-8548-5046804c5382" />
-<img width="530" height="78" alt="TerminalTestPythonScriptImage" src="https://github.com/user-attachments/assets/70b3eb63-5b5b-4013-b11d-e02e16111b49" />
-<img width="335" height="119" alt="microWritePythonPrintImage" src="https://github.com/user-attachments/assets/ce63ee7d-0ad9-4358-b4c6-3b49607c1a70" />
-<img width="718" height="404" alt="bashScripTestTerminalImage" src="https://github.com/user-attachments/assets/510f945a-8659-46df-b6c0-481e7193e7b7" />
-<img width="337" height="106" alt="bashImageMicrowriting" src="https://github.com/user-attachments/assets/341faead-e83e-4479-a3cd-6b7df5a6da91" />
-<img width="548" height="42" alt="TestCommand" src="https://github.com/user-attachments/assets/c13dcd7c-a5f5-4da0-8995-cace8ee57837" />
