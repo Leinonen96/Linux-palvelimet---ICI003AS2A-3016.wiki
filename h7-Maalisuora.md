@@ -184,3 +184,4 @@ Komento toimi onnistuneesti hakemistosta riippumatta ja tulosti: `Moro! Tämä o
 - Karvinen, T. 2026. Linux Palvelimet 2026 alkukevät. https://terokarvinen.com/linux-palvelimet/
 - Karvinen, T. 2018. Hello World Python3, Bash, C, C++, Go, Lua, Ruby, Java – Programming Languages on Ubuntu 18.04. https://terokarvinen.com/2018/hello-python3-bash-c-c-go-lua-ruby-java-programming-languages-on-ubuntu-18-04/
 - Karvinen, T. 2007. Shell Scripting. https://terokarvinen.com/2007/12/04/shell-scripting-4/
+- Tekstin jäsentelyssä on hyödynnetty Claude Sonnet tekoälyä
